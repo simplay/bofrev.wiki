@@ -48,4 +48,13 @@ a ticker thread (defining the world clock) should update the game.
 by inheriting from class Map, your map class has access to some special data structures, such as:
 + `@sound_effect` containing all predefined sounds that can be played (according to your meta_data class)
  + e.g. `@sound_effect.play(:foobarization)` to call the sound that maps to the key `:foobarization` in `sound_effect_list` in your MyfoobargameMetaData class.
-+ B
++ @grid the game grid filled with GameField instances. Have a look at their class docs. 
+ + usage example: draw onto the grid at a certain location: `@grid.field_at(idx, row_idx+1).color = Color.green`
++ `@prev_iter_grid` the grid state from the previous iteration
++ `@shape_manager` to detect collisions between Shape instances.
++ `@layer_manager` to draw Shape instances at different levels.
++ `initiate_game_over` to finish the game.
++ ...
+
+
++ 
