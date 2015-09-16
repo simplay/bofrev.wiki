@@ -26,13 +26,13 @@ end
 7. within this new class, MyfoobargameMap, define the following two methods:
 ```ruby
   def process_event(message)
-    raise "not implemented yet"
+    # my fancy event processing implementation
   end
 ```
 
 ```ruby
   def process_ticker
-    raise "not implemented yet"
+    # my fancy ticker event processing implementation
   end
 ```
 
