@@ -56,5 +56,32 @@ by inheriting from class Map, your map class has access to some special data str
 + `initiate_game_over` to finish the game.
 + ...
 
+10. Modify the method `derive_game_model` and extend it by your case statement (this will soon be refactored, tho). 
+```ruby
+# add this new path
+require_relative 'apps/myfoobargame/myfoobargame_meta_data'
 
-+ 
+class GameSettings
+  # modify this method and extend it by a new case to load your meta_data
+  def derive_game_model
+    case @selected_game
+    when 1
+      TetrisMetaData
+    when 2
+      GameOfLifeMetaData
+    when 3
+      SokobanMetaData
+    when 4
+      SnakeMetaData
+    when 5
+      PingPongMetaData
+    when 6
+      FractalMetaData
+    when 7
+      DemoSpritesMetaData
+    when 8
+      MyfoobargameMetaData
+    end
+  end
+
+``` 
