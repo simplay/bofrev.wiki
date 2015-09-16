@@ -24,6 +24,9 @@ class MyfoobargameMap < Map
 end
 ```
 7. within this new class, MyfoobargameMap, define the following two methods:
+
++ Define the method `process_event` that defines how user inputs should be processed. In other words, this method defines what should happen when a user presses some keyboard button, moves or drags his mouse over the canvas. The idea is to implement a handle that reacts to certain user input events, and then, define how those events should be handled and also how the game state should be updated accordingly. 
+
 ```ruby
   def process_event(message)
     # my fancy event processing implementation
