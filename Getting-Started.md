@@ -32,6 +32,9 @@ end
     # my fancy event processing implementation
   end
 ```
+
+the input argument message is an object of type Event, containing the name of the received user input and its content. Please have a look at the documentation of class Event and/or have a look at other bofrev apps.
+
 + Next, define the method `process_ticker` that defines how your game should be updated over time. More precisely, a so called ticker thread uses this method definition to periodically update the game accordingly. 
 
 a ticker thread (defining the world clock) should update the game. 
@@ -42,3 +45,7 @@ a ticker thread (defining the world clock) should update the game.
   end
 ```
 
+by inheriting from class Map, your map class has access to some special data structures, such as:
++ `@sound_effect` containing all predefined sounds that can be played (according to your meta_data class)
+ + e.g. `@sound_effect.play(:foobarization)` to call the sound that maps to the key `:foobarization` in `sound_effect_list` in your MyfoobargameMetaData class.
++ B
