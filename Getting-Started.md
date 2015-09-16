@@ -2,12 +2,37 @@ Lets say you plan do write your own bofrev application, lets call it _myfoobarga
 1. clone bofrev
 2. create a new sub directory in src/apps/ called myfoobargame
 3. cd into src/apps/myfoobargame
-4. create a new ruby file called myfoobargame_meta_data that looks like the following
+4. create a new ruby file called myfoobargame_meta_data.rb that looks like the following:
+
 ```ruby
 require 'game_meta_data'
 class MyfoobargameMetaData
  extends GameMetaData
 ...
+end
 ```
 
 5. define all abstract methods in MyfoobargameMetaData extended by GameMetaData. Please have a look at the docs in GameMetaData.
+6. create a new ruby file called myfoobargame_map.rb that looks like the following:
+```ruby
+require 'game_meta_data'
+require 'map'
+class MyfoobargameMap < Map
+ def initialize
+  super
+ end
+end
+```
+7. within this new class, MyfoobargameMap, define the following two methods:
+```ruby
+  def process_event(message)
+    raise "not implemented yet"
+  end
+```
+
+```ruby
+  def process_ticker
+    raise "not implemented yet"
+  end
+```
+
