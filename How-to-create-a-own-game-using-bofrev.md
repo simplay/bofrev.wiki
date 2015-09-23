@@ -1,5 +1,7 @@
 In the following an explanation how to create your own bofrev application. Please note that bofrev is still heavely under development and thus its "API" may change a lot. However, I try to keep this _howto_ up to date.
 
+**INFO**: This how-to is partially outdated. Instead putting an own game into `src/apps/` put it into `demos/`. I will update this article soon.
+
 Lets say you plan do write your own bofrev application, lets call it _myfoobargame_, then you will have to perform at least the following initial steps (note to myself - how about implementing a neat generator that allows to generate a basic running bofrev app?): 
 1. clone bofrev
 2. create a new sub directory in src/apps/ called myfoobargame
